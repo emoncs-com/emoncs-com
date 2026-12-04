@@ -2,7 +2,8 @@
 <h3 align="center">Computer Science Student | Full Stack Web Developer | ASP.NET · PHP · MERN</h3>
 
 <p align="center">
-  Building scalable web apps & AI-powered platforms from Dhaka, Bangladesh 🇧🇩
+  I build role-based web applications with clean, secure backends — from Dhaka, Bangladesh 🇧🇩<br/>
+  <b>Open to internships and junior developer roles</b>
 </p>
 
 ---
@@ -12,7 +13,8 @@
 - 💻 Full stack web development with **ASP.NET MVC (C#)**, **PHP & MySQL** and the **MERN stack**
 - 🤖 Working with **AI API integration** (OpenAI, Claude)
 - 🌱 Currently building **BHF — Bangladeshi Health & Fitness Platform**
-- 💼 Open to **freelance projects**
+- 🔐 Care about secure code: hashed passwords, prepared SQL statements, role-based access
+- 💼 Open to **internships, junior developer roles** and freelance projects
 - 📍 Based in **Dhaka, Bangladesh**
 
 ---
