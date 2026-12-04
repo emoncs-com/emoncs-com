@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Emon Mahmud 👋</h1>
-<h3 align="center">Computer Science Student | Full Stack Web Developer | ASP.NET · PHP · MERN</h3>
+<h3 align="center">Computer Science Student | Full Stack Web Developer | ASP.NET MVC · PHP · MySQL</h3>
 
 <p align="center">
   I build role-based web applications with clean, secure backends — from Dhaka, Bangladesh 🇧🇩<br/>
@@ -10,9 +10,9 @@
 
 ## 🚀 About Me
 - 🎓 Computer Science student who builds real web applications for academic and business use
-- 💻 Full stack web development with **ASP.NET MVC (C#)**, **PHP & MySQL** and the **MERN stack**
+- 💻 Full stack web development with **ASP.NET MVC (C#)** and **PHP & MySQL**
 - 🤖 Working with **AI API integration** (OpenAI, Claude)
-- 🌱 Currently building **BHF — Bangladeshi Health & Fitness Platform**
+- 🌱 Currently learning **React, Node.js, Express and MongoDB (MERN)**
 - 🔐 Care about secure code: hashed passwords, prepared SQL statements, role-based access
 - 💼 Open to **internships, junior developer roles** and freelance projects
 - 📍 Based in **Dhaka, Bangladesh**
@@ -21,28 +21,32 @@
 
 ## 🛠️ Tech Stack
 
-**Frontend:**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
 **Backend:**
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![ASP.NET](https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
+
+**Frontend:**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 **Database:**
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 
 **Tools:**
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
+![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
+
+**Currently learning:**
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-404D59?style=flat)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
 
 ---
 
@@ -70,14 +74,6 @@
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-
-### 🏥 BHF — Bangladeshi Health & Fitness Platform *(in progress)*
-> A MERN stack health tracking platform for Bangladeshi users — BMI suggestions, Bangladeshi meal planner, workout tracker and an AI health chatbot
-
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
-![Express](https://img.shields.io/badge/Express-404D59?style=flat)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white)
 
 ---
 
