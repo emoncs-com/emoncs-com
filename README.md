@@ -6,6 +6,10 @@
   <b>Open to internships and junior developer roles</b>
 </p>
 
+<p align="center">
+  <a href="https://emoncs-com.github.io/"><img src="https://img.shields.io/badge/Portfolio-emoncs--com.github.io-1D6B73?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio" /></a>
+</p>
+
 ---
 
 ## 🚀 About Me
@@ -87,6 +91,7 @@
 
 ## 📫 Contact Me
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-1D6B73?style=for-the-badge&logo=googlechrome&logoColor=white)](https://emoncs-com.github.io/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emonmahmudiubat@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/emoncs-com)
 
