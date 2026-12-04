@@ -56,6 +56,19 @@
 
 ## 🏗️ Featured Projects
 
+### 🩺 [BHF — Telemedicine Marketplace](https://github.com/emoncs-com/bhf-telemedicine) · [Live demo](https://emoncs-com.github.io/bhf-telemedicine/)
+> Connects patients with BMDC-verified doctors and partner hospitals in Bangladesh for video consultations
+
+- ✅ Four roles: patient, doctor, hospital admin, platform admin
+- ✅ Slot booking with no double-booking, escrow payments and refunds
+- ✅ Signed, amount-checked payment webhooks; verifiable digital prescriptions
+- ✅ API security tests (auth, access control, payments) running in GitHub Actions
+
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-404D59?style=flat)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
+
 ### 🎓 [Student Performance Management System](https://github.com/emoncs-com/Student-Performance-Management-System)
 > ASP.NET MVC web app for managing academic performance between admins, teachers and students
 
